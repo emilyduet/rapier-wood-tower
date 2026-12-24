@@ -6,6 +6,8 @@
 
 **直接玩（手機、電腦都可以，不用下載）：https://emilyduet.github.io/rapier-wood-tower/**
 
+影片：https://youtu.be/JpahTHf4-X4
+
 ![歪成這樣還放得住](media/lean.jpg)
 
 ## 怎麼玩
